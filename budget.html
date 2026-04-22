@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Budgets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Budgets & Categories</h1>
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="add.html">Add Expense</a>
+        <a href="expenses.html">Expenses</a>
+    </nav>
+</header>
+
+<main>
+    <div class="budget-top-row">
+        <section class="budget-panel">
+            <h2>Add Category</h2>
+            <form id="categoryForm">
+                <input type="text" id="newCategory" placeholder="e.g. Groceries" required>
+                <button type="submit">Add Category</button>
+            </form>
+            <div id="categoryManager"></div>
+        </section>
+
+        <section class="budget-panel">
+            <h2>Set Budget</h2>
+            <form id="budgetForm">
+                <select id="budgetCategory"></select>
+                <input type="number" id="budgetAmount" placeholder="Amount $" step="0.01" min="0" required>
+                <button type="submit">Save Budget</button>
+            </form>
+        </section>
+    </div>
+
+    <section class="budget-status-section">
+        <h2>Budget Status</h2>
+        <div id="budgetList"></div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
